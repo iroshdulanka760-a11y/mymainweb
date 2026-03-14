@@ -1,0 +1,6 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "dula-h4x-web-solutions"
+pages_build_output_dir = "dist"
+
+[vars]
+# GEMINI_API_KEY = "your-api-key-here"
