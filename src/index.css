@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-neon-blue: #00d2ff;
+  --color-neon-blue-dark: #0099cc;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white font-sans selection:bg-neon-blue/30;
+  }
+}
+
+.glass-card {
+  @apply bg-white/5 border border-white/10 backdrop-blur-md rounded-2xl;
+}
+
+.neon-glow {
+  box-shadow: 0 0 15px rgba(0, 210, 255, 0.3);
+}
+
+.neon-text {
+  @apply text-neon-blue;
+  text-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+}
+
+.btn-neon {
+  @apply bg-neon-blue text-black font-semibold px-8 py-3 rounded-full transition-all duration-300 hover:bg-white hover:shadow-[0_0_20px_rgba(0,210,255,0.6)] active:scale-95;
+}
+
+.section-padding {
+  @apply py-20 px-6 md:px-12 lg:px-24;
+}
